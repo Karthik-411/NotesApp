@@ -1,16 +1,7 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+A simple, clean notes-taking web app built with React and Vite, styled using Tailwind CSS. Add notes with a title and content, view them as cards, and delete any note instantly with a single click.
+✨ Features
+Add Notes — Create a note with a title and body text
+Live Notes Grid — All saved notes are displayed instantly in a responsive card grid
+Delete Notes — Remove any note with the click of an icon
+Responsive Layout — Split-screen layout (form on the left, notes grid on the right) that adapts on smaller screens using Tailwind's responsive utilities
+Lightweight State Management — Built entirely with React's useState hook, no external state library needed

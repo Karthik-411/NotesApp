@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import "remixicon/fonts/remixicon.css";
 
 const App = () => {
   const [headding, setHeadding] = useState("");
@@ -59,7 +58,7 @@ const App = () => {
         ></textarea>
 
         <button className="w-full active:bg-blue-500 bg-blue-800 p-7   font-bold text-white  rounded-full">
-          subbmit
+          submit
         </button>
       </form>
       <div className="lg:ml-20 w-full h-full lg:border-l-2 lg:1/2 ">
